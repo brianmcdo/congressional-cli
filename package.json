@@ -1,0 +1,42 @@
+{
+  "name": "congressional-cli",
+  "version": "1.0.0",
+  "description": "Pull congressional bills from Congress.gov and store them as markdown files for AI agents",
+  "type": "module",
+  "bin": {
+    "congressional": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "bun ./index.ts",
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "test:unit": "bun test tests/unit",
+    "test:integration": "bun test tests/integration",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "congress",
+    "congressional",
+    "bills",
+    "legislation",
+    "congress-gov",
+    "api",
+    "cli",
+    "markdown",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
+}

@@ -1,0 +1,20 @@
+# Source (dist/ is shipped instead)
+src/
+tests/
+scripts/
+index.ts
+tsconfig.json
+
+# Dev/build artifacts
+bun.lockb
+*.tsbuildinfo
+
+# Config
+.env
+.env.*
+.gitignore
+.cursor/
+
+# Data
+bills/
+TODO.md
